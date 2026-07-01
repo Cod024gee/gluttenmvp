@@ -1,0 +1,10 @@
+{
+  "name": "GlutenFreeMart",
+  "short_name": "GFMart",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f0",
+  "theme_color": "#639833",
+  "description": "Premium gluten-free grocery storefront with guest browsing, delivery tracking, and secure checkout UX."
+}
